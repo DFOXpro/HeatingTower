@@ -234,3 +234,5 @@ circuit_connector_definitions["heating-tower"] = circuit_connector_definitions.c
       universal_connector_template,
       { variation = 30, main_offset = util.by_pixel(-12, 17), shadow_offset = util.by_pixel(10, 30), show_shadow = false }
     )
+
+require("compat.space-exploration")
